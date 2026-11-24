@@ -1,2 +1,4 @@
 .DS_Store
 /backups/
+config.bat
+node_modules
